@@ -252,7 +252,7 @@
       // Récupère l'image à la position précédente
       // ou, si elle n'existe pas, la dernière image du tableau.
       next =
-        imagesCollection[index] ||
+        imagesCollection[index - 1] ||
         imagesCollection[imagesCollection.length - 1];
 
       // Met à jour la source de l'image affichée dans la modale.
@@ -315,7 +315,7 @@
 
       // Récupère l'image à la position suivante
       // ou, si elle n'existe pas, la première image du tableau.
-      next = imagesCollection[index] || imagesCollection[0];
+      next = imagesCollection[index + 1] || imagesCollection[0];
 
       // Met à jour la source de l'image affichée dans la modale.
       $(".lightboxImage").attr("src", $(next).attr("src"));
